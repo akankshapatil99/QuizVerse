@@ -101,5 +101,11 @@ npm run dev
 - **GET** `/api/chain/userRewards/:addr`: Fetches rewards for a specific user.
 
 ---
+---
+
+## 📈 Project Evolution
+QuizVerse is constantly evolving. We follow a robust branching strategy to ensure code quality and stable releases. Recent updates include enhanced documentation and streamlined CI/CD workflows.
+
 Developed with ❤️ by **QuizzyBees**
+
 
