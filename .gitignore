@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.local
+.env.*.local
+dist/
+build/
+.DS_Store
+backend/node_modules/
+backend/.env
+hardhat/node_modules/
+artifacts/
+cache/
